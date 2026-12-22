@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <title>Wahyu Wahid Portfolio</title>
+  <meta charset="utf-8" />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("ww-theme"); } catch (e) {}
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="theme-color" content="#FAF4EA">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/fresh.css" />
+</head>
+
+<body>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="detail-top">
+    <div class="wrap">
+      <a href="index.html#section-portfolio" class="back"><span class="ic"><i class="fa-solid fa-arrow-left"></i></span> Back</a>
+      <div class="detail-top__right">
+        <div class="profile-card">
+          <img src="images/image_1.jpg" alt="Profile Picture" class="profile-img" />
+          <div>Wahyu Wahid</div>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Ganti mode gelap / terang"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="detail-hero">
+    <span class="blob blob--coral" aria-hidden="true"></span>
+    <span class="blob blob--ink" aria-hidden="true"></span>
+    <div class="wrap">
+      <span class="eyebrow fade-in" style="--d:.1s">Project 03</span>
+      <h1 class="title" data-split><strong>ANALISIS DATA WARUNG INDOMIE</strong></h1>
+    </div>
+  </section>
+
+  <main class="article">
+    <div class="info reveal">
+      <p><span class="lbl"> Tentang Data : </span> Data ini merupakan data penjualan dari Warmindo (Warung Makan Indomie) di Indonesia. Data ini mencakup berbagai transaksi yang terjadi di Warmindo, termasuk jumlah produk yang terjual, harga, dan total pendapatan. Data tersebut dikumpulkan dari berbagai sumber Warmindo dengan metode pencatatan transaksi yang terdokumentasi.</p>
+    </div>
+    <div class="info reveal">
+      <p><span class="lbl">Tools Analisis : Python &amp; Looker Studio</span></p>
+    </div>
+
+    <div class="meta-row reveal">
+      <a class="pill-link" href="https://docs.google.com/spreadsheets/d/1DMhtoIyZ1PTl3mtUG8MT2wzxCO7wb6RK/edit?usp=sharing&ouid=104807928707734210091&rtpof=true&sd=true" target="_blank" rel="noopener">
+        <i class="fa-solid fa-database"></i><span class="k">Data :</span> Download Data</a>
+      <a class="pill-link" href="https://lookerstudio.google.com/reporting/f263ef73-809c-468d-a7b2-663156d02ed9" target="_blank" rel="noopener">
+        <i class="fa-solid fa-chart-line"></i><span class="k">Dashboard :</span> Look At The Dashboard</a>
+    </div>
+
+    <h2 class="block-title reveal">WORLD CLOUD</h2>
+    <figure class="figure reveal"><img src="images/DASHBOARD_WARMINDO_BY_W.W_page-0001.jpg" alt="gambar tidak tampil" /></figure>
+    <div class="summary reveal">
+      <span class="tag">Summary :</span>
+      <p>1. Penjualan Bulanan : Kita bisa melihat penjualan bulanan di Warmindo itu relatif stabil, ada yang memang pada bulan tertentu penjualannya itu meningkat seperti di bulan Juli. Dalam hal ini harus mempersiapkan dan memperhatikan stok sajian di warung Warmindo.</p>
+      <p>2. Top 5 Pelanggan : Kita bisa berikan penawaran terhadap mereka untuk brand ambasador lauching menu terbaru, promo-promo dan testimoni dari warung kita(Warmindo).</p>
+      <p>3. Jenis Pesanan &amp; Metode Pembayaran : Untuk Jenis Pesanan selama pridode tertentu itu masih seimbang antaran Delivery &amp; Dine-In. Dalam hal ini kita tidak perlu cemas akan mempersiapkan tempat untuk pelanggan yang Dine-In, tetapi harus ada sesuai yang di butuhkan saja. Untuk Metode Pembayaran yang dilakukan oleh pelanggan itu sangat mendominasi dengan menggunakkan pembayaran QRIS. Sedangkan metode pembayaran CASH itu perhitungannya jauh di bawah QRIS. Dalam hal ini pelanggan kita itu peka akan perkembangan zaman dan kemungkinan pelanggan kita di dominasi oleh anak muda. Sedangkan yang CASH bisa jadi pelanggan yang masih belum mau untuk mengikuti perkembangan zaman dan teknologi.</p>
+      <p>4. Topping &amp; Varian Indomie : Dari Top 5 penjualan terlaris utuk Topping &amp; Varian Indimie, kita bisa mix untuk membuat menu baru, kemudian kita juag bisa berikan menu paket hemat untuk pelanggan dan juga kita bisa berikan promo menarik untuk pelanggan dari penjualan Top 5 antara Topping &amp; Varian Indomie.</p>
+    </div>
+  </main>
+
+  <button class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="js/fresh.js"></script>
+</body>
+
+</html>

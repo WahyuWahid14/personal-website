@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <title>Wahyu Wahid Portfolio</title>
+  <meta charset="utf-8" />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("ww-theme"); } catch (e) {}
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="theme-color" content="#FAF4EA">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/fresh.css" />
+</head>
+
+<body>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="detail-top">
+    <div class="wrap">
+      <a href="index.html#section-portfolio" class="back"><span class="ic"><i class="fa-solid fa-arrow-left"></i></span> Back</a>
+      <div class="detail-top__right">
+        <div class="profile-card">
+          <img src="images/image_1.jpg" alt="Profile Picture" class="profile-img" />
+          <div>Wahyu Wahid</div>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Ganti mode gelap / terang"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="detail-hero">
+    <span class="blob blob--coral" aria-hidden="true"></span>
+    <span class="blob blob--ink" aria-hidden="true"></span>
+    <div class="wrap">
+      <span class="eyebrow fade-in" style="--d:.1s">Project 05</span>
+      <!-- <h1 class="title" data-split><strong>ANALISIS SEDERHANA DATA PARKIR MENGGUNAKAN SQL</strong></h1> -->
+    </div>
+  </section>
+
+  <main class="article">
+    <!-- Konten halaman ini masih dinonaktifkan (sama seperti versi sebelumnya).
+         Hapus tanda komentar di bawah untuk menampilkannya.
+
+    <div class="info reveal">
+      <p><span class="lbl"> Tentang Data : </span> Data ini adalah data yang di buat menggunakan AI yaitu dengan Chat GPT yang di dalamnya terdapat data pengunjung dan data transaksi. Di dalam data pengunjung terdapat data-data seperti data id_pengunjung, nama, jenis kelamin, umur dan alamat, kemudian di dalam data transaksi terdapat variabel data seperti data id_transaksi, id_pengunjung, waktu masuk, waktu keluar dan biaya. Data ini di analisis untuk mengetahui</p>
+    </div>
+    <div class="info reveal">
+      <p><span class="lbl">Tujuan Analisis : </span> Untuk mengetahui penghasilan yang di dapat setiap bulannya. Kemudian jumlah transaksi yang di hasilkan setiap bulannya. Dan juga melihat pengunjung dengan biaya transaksi parkir tertinggi (TOP 5)</p>
+    </div>
+    <div class="info reveal">
+      <p><span class="lbl">Tools Analisis : SQL</span></p>
+    </div>
+
+    <h2 class="block-title reveal">RESULT</h2>
+    <figure class="figure reveal"><img src="images/analisis_sql1.png" alt="gambar tidak tampil" /></figure>
+    <figure class="figure reveal"><img src="images/analisis_sql2.png" alt="gambar tidak tampil" /></figure>
+    <figure class="figure reveal"><img src="images/analisis_sql3.png" alt="gambar tidak tampil" /></figure>
+    <figure class="figure reveal"><img src="images/analisis_sql4.png" alt="gambar tidak tampil" /></figure>
+    <div class="summary reveal">
+      <span class="tag">Summary :</span>
+      <p>Nahh... dari hasil pencarian informasi/analisis yang saya dapat terkait dataset parkir, kita bisa melihat seksama bahwasannnyn income yang di dapat setiap bulannya dalam beberapa bulan kebelakang, bahwasannya nilai income yang di dapat hingga saat ini itu cenderung mengalami penurunan dalam segi income. Biasanya Ini bisa di sebabkan oleh beberapa hal di antaranya yaitu salah satunya perusaahaan membukan usaha awal mereka(grand opening), yang dimana banyak terdapat discount atupun penawaran spesial terhadap calon konsumen mereka. Begitu juga dengan jumlah niali transaksi di setiap bulan.</p>
+      <p>Kita bisa melihat juga 5 nilai biaya transaksi tertinggi itu berkisar Rp.90.000, dalam hal ini di hari" tertentu saja, mungkin bisa juga dalam hal memberi penawaran menarik terhadap konsumen, sehingga banyak yang tertarik dan meningkatkan nilai income parkir.</p>
+    </div>
+    -->
+  </main>
+
+  <button class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="js/fresh.js"></script>
+</body>
+
+</html>

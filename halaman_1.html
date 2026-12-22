@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <title>Wahyu Wahid Portfolio</title>
+  <meta charset="utf-8" />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("ww-theme"); } catch (e) {}
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="theme-color" content="#FAF4EA">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/fresh.css" />
+</head>
+
+<body>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="detail-top">
+    <div class="wrap">
+      <a href="index.html#section-portfolio" class="back"><span class="ic"><i class="fa-solid fa-arrow-left"></i></span> Back</a>
+      <div class="detail-top__right">
+        <div class="profile-card">
+          <img src="images/image_1.jpg" alt="Profile Picture" class="profile-img" />
+          <div>Wahyu Wahid</div>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Ganti mode gelap / terang"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="detail-hero">
+    <span class="blob blob--coral" aria-hidden="true"></span>
+    <span class="blob blob--ink" aria-hidden="true"></span>
+    <div class="wrap">
+      <span class="eyebrow fade-in" style="--d:.1s">Project 01</span>
+      <h1 class="title" data-split><strong>Analisis Superstore Sales </strong></h1>
+    </div>
+  </section>
+
+  <main class="article">
+    <div class="info reveal">
+      <p>Sebagai seorang Data Analyst, kamu mendapatkan permintaan dari tim
+        manajemen untuk menganalisis performa penjualan produk dalam empat tahun terakhir. Tujuan dari analisis
+        ini adalah untuk memahami produk mana yang paling banyak dipesan, tren pemesanan berdasarkan waktu, serta
+        kontribusi setiap produk terhadap total pendapatan. Data yang kamu miliki berisi informasi pemesanan mulai
+        dari. Row ID Order ID, Order Date, Ship Date, Ship Mode, Customer ID, Customer Name, Segment, Country,
+        City, State, Postal Code, Region, Product ID, Category, Sub-Category, Product Name, Sales.</p>
+    </div>
+    <div class="info reveal">
+      <p><span class="lbl">Permasalahan:</span>
+        Bagaimana tren Penjualan selama 4 tahun terakhir ini, apakah ada peningkatan penjualan di setiap tahunnya?
+        Selama 4 Tahun terkahir, berapa total pendapatan, Jumlah Pesana, serta Jumlah Penjualan Produk?
+        Apakah terdapat pola pemesanan pada priode tertentu yang dapat dijadikan acuan untuk promosi?</p>
+    </div>
+    <div class="info reveal">
+      <p><span class="lbl">Tujuan Analisis:</span>
+        Mengidentifikasi apakah ada pertumbuhan penjualan serta pendapatan produk di setiap tahunnya, guna utnuk
+        membantu tim manajemen utuk melihat pertumbuhan penjualan.
+        Memberikan rekomendasi waktu promosi berdasarkan pola pemesanan waktu untuk meningkatkan penjualan.
+        Menentukan kontribusi setiap kategori produk untuk mengetahui preferensi konsumen terhadap jenis kategori
+        barang tertentu.
+      </p>
+    </div>
+    <div class="info reveal">
+      <p><span class="lbl">Analysis Objective :</span>
+        Mengidentifikasi produk yang sering dipesan untuk memandu promosi.
+        Menganalisis tren waktu pemesanan untuk memahami perilaku pelanggan.
+        Menghitung kontribusi tiap kategori terhadap pendapatan total.
+      </p>
+    </div>
+
+    <div class="meta-row reveal">
+      <a class="pill-link" href="https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting" target="_blank" rel="noopener">
+        <i class="fa-solid fa-database"></i><span class="k">Data :</span> https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting</a>
+    </div>
+
+    <figure class="figure reveal"><img src="images/dashboardanalisisuperstore1.jpg" alt="gambar tidak tampil" /></figure>
+    <figure class="figure reveal"><img src="images/dashboardanalisisuperstore2.jpg" alt="gambar tidak tampil" /></figure>
+    <figure class="figure reveal"><img src="images/dashboardanalisisuperstore3.jpg" alt="gambar tidak tampil" /></figure>
+    <figure class="figure reveal"><img src="images/dashboardanalisisuperstore4.jpg" alt="gambar tidak tampil" /></figure>
+    <figure class="figure reveal"><img src="images/dashboardanalisisuperstore5.jpg" alt="gambar tidak tampil" /></figure>
+  </main>
+
+  <button class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="js/fresh.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>Wahyu Wahid Portfolio</title>
+	<meta charset="utf-8">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("ww-theme"); } catch (e) {}
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="theme-color" content="#FAF4EA">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+	<link rel="stylesheet" href="css/fresh.css">
+</head>
+
+<body>
+
+	<div class="progress" aria-hidden="true"></div>
+
+	<!-- ================= NAV ================= -->
+	<nav class="nav" id="pb-navbar" aria-label="Main">
+		<a href="#section-home" class="nav__brand"><span class="dot"></span>Wahyu Wahid</a>
+		<button class="nav__toggle" type="button" aria-controls="navbarsExample09" aria-expanded="false"
+			aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+		<ul class="nav__links" id="navbarsExample09">
+			<li class="nav__pill" aria-hidden="true"></li>
+			<li><a href="#section-home">Home</a></li>
+			<li><a href="#section-about">About</a></li>
+			<li><a href="#section-portfolio">Portfolio</a></li>
+			<li><a href="#section-myskills">My Skills</a></li>
+			<li><a href="#section-contact">Contact</a></li>
+			<li class="nav__note">THANKS FOR RIVIEW MY PROFILE</li>
+		</ul>
+		<button class="theme-toggle" type="button" data-theme-toggle aria-label="Ganti mode gelap / terang"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+	</nav>
+
+	<!-- ================= HERO ================= -->
+	<section class="hero" id="section-home">
+		<div class="hero__bg" aria-hidden="true"></div>
+		<span class="blob blob--coral" aria-hidden="true"></span>
+		<span class="blob blob--ink" aria-hidden="true"></span>
+
+		<div class="wrap hero__grid">
+			<div class="hero__text">
+				<span class="hello fade-in" style="--d:.2s"><span class="wave">👋</span> Welcome!</span>
+				<h1 data-split>Hello, I'm <strong>Wahyu <span class="accent">Wahid</span></strong></h1>
+				<p class="hero__sub fade-in" style="--d:1.05s">and this is My Profile</p>
+				<div class="hero__cta fade-in" style="--d:1.25s">
+					<a href="#section-portfolio" class="btn" data-magnetic>See My Project <i class="fa-solid fa-arrow-down"></i></a>
+					<a href="#section-contact" class="btn btn--ghost" data-magnetic>Hire Me <i class="fa-regular fa-paper-plane"></i></a>
+				</div>
+			</div>
+
+			<div class="hero__art" aria-hidden="true">
+				<div class="hero__ring"></div>
+				<div class="hero__photo"><img src="images/image_1.jpg" alt=""></div>
+				<span class="chip chip--1"><i class="fa-solid fa-chart-simple"></i> Data Analysis</span>
+				<span class="chip chip--2"><i class="fa-solid fa-briefcase"></i> Business</span>
+				<span class="chip chip--3"><i class="fa-solid fa-graduation-cap"></i> UIN Medan</span>
+			</div>
+		</div>
+
+		<a href="#section-about" class="scroll-cue" aria-label="Scroll down"></a>
+	</section>
+
+	<!-- ================= MARQUEE ================= -->
+	<div class="marquee" aria-hidden="true">
+		<div class="marquee__track">
+			<div class="marquee__item">
+				<span>PYTHON</span><i class="fa-solid fa-asterisk"></i>
+				<span>SQL</span><i class="fa-solid fa-asterisk"></i>
+				<span>TABLUE</span><i class="fa-solid fa-asterisk"></i>
+				<span>LOOKER STUDIO</span><i class="fa-solid fa-asterisk"></i>
+				<span>WORD | EXCEL | PPT</span><i class="fa-solid fa-asterisk"></i>
+			</div>
+			<div class="marquee__item">
+				<span>PYTHON</span><i class="fa-solid fa-asterisk"></i>
+				<span>SQL</span><i class="fa-solid fa-asterisk"></i>
+				<span>TABLUE</span><i class="fa-solid fa-asterisk"></i>
+				<span>LOOKER STUDIO</span><i class="fa-solid fa-asterisk"></i>
+				<span>WORD | EXCEL | PPT</span><i class="fa-solid fa-asterisk"></i>
+			</div>
+		</div>
+	</div>
+
+	<!-- ================= ABOUT ================= -->
+	<section class="section" id="section-about">
+		<div class="wrap about__grid">
+			<div class="about__media reveal reveal--left">
+				<div class="about__frame">
+					<img src="images/image_1.jpg" alt="Image placeholder">
+				</div>
+				<div class="about__sticker" aria-hidden="true">
+					<svg viewBox="0 0 112 112">
+						<defs>
+							<path id="circ" d="M56,56 m-40,0 a40,40 0 1,1 80,0 a40,40 0 1,1 -80,0" />
+						</defs>
+						<text><textPath href="#circ">DATA • ANALYSIS • BUSINESS •</textPath></text>
+					</svg>
+					<i class="fa-solid fa-chart-pie"></i>
+				</div>
+			</div>
+
+			<div class="about__text">
+				<span class="eyebrow reveal">01 — About</span>
+				<h2 class="title reveal" style="--stagger:1">
+					<span class="squiggle"><strong>About Me</strong>
+						<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true">
+							<path d="M3 13 Q 28 3, 52 11 T 101 11 T 150 11 T 197 9" />
+						</svg>
+					</span>
+				</h2>
+				<p class="lead-in reveal" style="--stagger:2"><b>Hello, I'm Wahyu Wahid!</b></p>
+				<p class="reveal" style="--stagger:3">Currently 20 years old, I am a student at <span class="hl">UIN
+						Medan</span> majoring in Islamic Insurance. I am currently building my career in the field of data,
+					particularly in <span class="hl">data analysis and business</span>. I believe that every number has an
+					interesting story
+					to tell.</p>
+				<p class="reveal" style="--stagger:4">Sports is one of my main hobbies, reflecting
+					a healthy and active lifestyle. The combination of my career in data analysis and physical
+					well-being can provide unique insights into a holistic approach to life.</p>
+				<div class="about__cta reveal" style="--stagger:5">
+					<a href="#section-contact" class="btn" data-magnetic>Hire Me <i class="fa-solid fa-hand-sparkles"></i></a>
+					<a href="https://drive.google.com/file/d/1I9V_5sO2LJYknh6VprGSH-lThhwmzQWf/view?usp=sharing"
+						class="btn btn--ghost" target="_blank" rel="noopener" data-magnetic>Download CV <i class="fa-solid fa-download"></i></a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ================= PROJECTS ================= -->
+	<section class="section projects" id="section-portfolio">
+		<div class="wrap">
+			<div class="head-center">
+				<span class="eyebrow reveal">02 — Portfolio</span>
+				<h2 class="title reveal" style="--stagger:1">
+					<span class="squiggle"><strong>My Project </strong>
+						<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true">
+							<path d="M3 13 Q 28 3, 52 11 T 101 11 T 150 11 T 197 9" />
+						</svg>
+					</span>
+				</h2>
+			</div>
+
+			<div class="projects__grid">
+
+				<article class="project project--feature reveal" data-tilt>
+					<div class="project__thumb">
+						<img src="images/gabar_superstore.jpg" alt="">
+						<span class="project__num">01</span>
+						<span class="project__go"><i class="fa-solid fa-arrow-right"></i></span>
+					</div>
+					<div class="project__body">
+						<h3 class="project__title"><a href="halaman_1.html">ANALISIS SUPERSTORE SALES</a></h3>
+						<p class="project__desc">Data ini adalah kumpulan data retail superstore selama 4 tahun</p>
+						<p class="project__date"><i class="fa-regular fa-calendar"></i> Tanggal Publikasi : 09 Desember 2024</p>
+					</div>
+				</article>
+
+				<article class="project reveal" style="--stagger:1" data-tilt>
+					<div class="project__thumb">
+						<img src="images/mobilsentiment.jpg" alt="">
+						<span class="project__num">02</span>
+						<span class="project__go"><i class="fa-solid fa-arrow-right"></i></span>
+					</div>
+					<div class="project__body">
+						<h3 class="project__title"><a href="halaman_2.html">ANALISIS SENTIMENT  INTENSIF MOBIL LISTRIK INDONESIA</a></h3>
+						<p class="project__desc">Data ini adalah kumpulan data komentar masyarakat terhadap pemberlakuan mobil listrik di indonesia</p>
+						<p class="project__date"><i class="fa-regular fa-calendar"></i> Tanggal Publikasi : 2 Agustus 2024</p>
+					</div>
+				</article>
+
+				<article class="project reveal" data-tilt>
+					<div class="project__thumb">
+						<img src="images/gambarwarmindo.jpg" alt="">
+						<span class="project__num">03</span>
+						<span class="project__go"><i class="fa-solid fa-arrow-right"></i></span>
+					</div>
+					<div class="project__body">
+						<h3 class="project__title"><a href="halaman_3.html">ANALISIS WARMINDO</a></h3>
+						<p class="project__desc">Data ini adalah kumpulan data warung indomie selama priode</p>
+						<p class="project__date"><i class="fa-regular fa-calendar"></i> Tanggal Publikasi : 2 Agustus 2024</p>
+					</div>
+				</article>
+
+				<article class="project reveal" style="--stagger:1" data-tilt>
+					<div class="project__thumb">
+						<img src="images/motor_berjejer_rapi.jpg" alt="">
+						<span class="project__num">04</span>
+						<span class="project__go"><i class="fa-solid fa-arrow-right"></i></span>
+					</div>
+					<div class="project__body">
+						<h3 class="project__title"><a href="halaman_4.html">ANALISIS SEDERHANA MENGGUNAKAN SQL</a></h3>
+						<p class="project__desc">Data ini adalah kumpulan data parkir yang di buat menggunakan Open AI</p>
+						<p class="project__date"><i class="fa-regular fa-calendar"></i> Tanggal Publikasi : 20 Juni 2024</p>
+					</div>
+				</article>
+
+				<article class="project reveal" style="--stagger:2" data-tilt>
+					<div class="project__thumb">
+						<img src="images/motor_berjejer_rapi.jpg" alt="">
+						<span class="project__num">05</span>
+						<span class="project__go"><i class="fa-solid fa-arrow-right"></i></span>
+					</div>
+					<div class="project__body">
+						<h3 class="project__title"><a href="halaman_5.html">ANALISIS SEDERHANA MENGGUNAKAN SQL</a></h3>
+						<p class="project__desc">Data ini adalah kumpulan data parkir yang di buat menggunakan Open AI</p>
+						<p class="project__date"><i class="fa-regular fa-calendar"></i> Tanggal Publikasi : 20 Juni 2024</p>
+					</div>
+				</article>
+
+			</div>
+		</div>
+	</section>
+
+	<!-- ================= SKILLS ================= -->
+	<section class="section skills" id="section-myskills">
+		<div class="wrap">
+			<div class="head-center">
+				<span class="eyebrow reveal">03 — Toolkit</span>
+				<h2 class="title reveal" style="--stagger:1">
+					<span class="squiggle"><strong>My Skills</strong>
+						<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true">
+							<path d="M3 13 Q 28 3, 52 11 T 101 11 T 150 11 T 197 9" />
+						</svg>
+					</span>
+				</h2>
+			</div>
+
+			<div class="skills__grid">
+				<div class="skill reveal reveal--zoom">
+					<img src="images/gambar_python.png" alt="Python">
+					<div class="skill__name">PYTHON</div>
+				</div>
+				<div class="skill reveal reveal--zoom" style="--stagger:1">
+					<img src="images/gambar_sql_3-removebg-preview.png" alt="SQL">
+					<div class="skill__name">SQL</div>
+				</div>
+				<div class="skill reveal reveal--zoom" style="--stagger:2">
+					<img src="images/Tableau-Logo-removebg-preview.png" alt="Tableau">
+					<div class="skill__name">TABLUE</div>
+				</div>
+				<div class="skill reveal reveal--zoom" style="--stagger:1">
+					<img src="images/Looker-removebg-preview.png" alt="Looker Studio">
+					<div class="skill__name">LOOKER STUDIO</div>
+				</div>
+				<div class="skill reveal reveal--zoom" style="--stagger:2">
+					<img src="images/microsoft_office.png" alt="Microsoft Office">
+					<div class="skill__name">WORD | EXCEL | PPT</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ================= CONTACT ================= -->
+	<section class="section contact" id="section-contact">
+		<span class="contact__blob" aria-hidden="true"></span>
+		<div class="wrap">
+			<div class="head-center">
+				<span class="eyebrow reveal">04 — Say Hi</span>
+				<h2 class="title reveal" style="--stagger:1"><strong>My Profile Networks And Social Media</strong></h2>
+			</div>
+
+			<div class="contact__grid">
+				<div class="contact__card reveal">
+					<span class="contact__icon"><i class="fab fa-google"></i></span>
+					<i class="fa-solid fa-arrow-up-right-from-square arrow" aria-hidden="true"></i>
+					<a href="mailto:recipient@wahyuwahid146.com" target="_blank" class="site-link">wahyuwahid146@gmail.com</a>
+				</div>
+				<div class="contact__card reveal" style="--stagger:1">
+					<span class="contact__icon"><i class="fab fa-whatsapp"></i></span>
+					<i class="fa-solid fa-arrow-up-right-from-square arrow" aria-hidden="true"></i>
+					<a href="https://api.whatsapp.com/send/?phone=6285296998217&text&type=phone_number&app_absent=0"
+						class="site-link" target="_blank" rel="noopener">085296998217</a>
+				</div>
+				<div class="contact__card contact__card--addr reveal" style="--stagger:2">
+					<span class="contact__icon"><i class="fa-solid fa-house"></i></span>
+					<span class="site-link">Jl. Bulu Cina Kec. Hamparan Perak Kab. Deli Serdang Sumatera Utara</span>
+				</div>
+				<div class="contact__card reveal" style="--stagger:1">
+					<span class="contact__icon"><i class="fa-brands fa-instagram"></i></span>
+					<i class="fa-solid fa-arrow-up-right-from-square arrow" aria-hidden="true"></i>
+					<a href="https://www.instagram.com/_wahyuwhd/" target="_blank" rel="noopener" class="site-link">@_wahyuwhd</a>
+				</div>
+				<div class="contact__card reveal" style="--stagger:2">
+					<span class="contact__icon"><i class="fa-brands fa-linkedin"></i></span>
+					<i class="fa-solid fa-arrow-up-right-from-square arrow" aria-hidden="true"></i>
+					<a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener" class="site-link">Wahyu Wahid</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="footer">
+		<div class="wrap">
+			<strong>Wahyu Wahid</strong>
+			<span>THANKS FOR RIVIEW MY PROFILE <span class="heart">♥</span></span>
+		</div>
+	</footer>
+
+	<button class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+	<script src="js/fresh.js"></script>
+</body>
+
+</html>
